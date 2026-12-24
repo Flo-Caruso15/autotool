@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autotool",
+  "version": "1.0.0",
+  "name": "AutoTool",
+  "description": "Fuehrt Commands aus, wenn ein Tool fast kaputt oder wieder voll repariert ist.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.autotool.AutoTool"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
